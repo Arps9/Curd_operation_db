@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit your post</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Edit your post</h1>
+    <div class="post">
+        <h3 class="name">
+          @<%=post.name%>
+          </h3>
+          <p><%=post.id%></p>
+        <form method="post" action="http://localhost:3000/posts/edit/<%=post.id%>?_method=PATCH">
+           <textarea name="content"><%=post.content%>
+          </textarea>
+          <button>Save post</button>
+        
+        </form>
+    </div>
+</body>
+</html>
